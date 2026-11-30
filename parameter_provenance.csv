@@ -1,0 +1,20 @@
+parameter,value,evidence_class,manuscript_location,source_or_caveat
+upper-tail Poisson mean,0.25,assumed manuscript benchmark,§4–4.3,0.25=rho V times p_u with rho V=5 and p_u=0.05
+GPD exponential scale,50 um,assumed manuscript benchmark,§4–4.3,shape xi=0 used for the nominal calculation
+bracket P1 a50,152 um,published AlSi10Mg measurement,§4–4.4,Rusnati et al. Materials & Design 248 (2024) 113467 Table 2
+probit POD width,40 um,assumed,§4–4.4,not fitted to hit/miss points
+forward log sizing SD,0.117,assumed mapping of published inverse scatter,§4–4.4,not a published forward calibration
+critical defect size 160 um,160 um,assumed benchmark,§4–4.2,not fatigue-calibrated
+shared scanner-state POD a50,112 and 192 um,assumed,§4.1,two-state illustrative comparison
+extra external rejection count,0.15,assumed,§4.1,independent additional reject pathway
+false indication count,0.05,assumed,§4.1,independent Poisson approximation
+Sobol parameter ranges,see script,assumed,§4.2,not statistical confidence interval
+"two-zone C,m,KIC,threshold",see script,assumed,§4.3,synthetic mechanics only
+Task6 AlSi10Mg Paris C,3.1e-10 SI,published material measurement,§4.4,Paul et al. Acta Mater. 293 (2025) 121070 Table 2
+Task6 AlSi10Mg Paris m,3.3,published material measurement,§4.4,Paul et al. Acta Mater. 293 (2025) 121070 Table 2
+Task6 long crack DKth,1.7 MPa sqrt(m),published material measurement,§4.4,Paul et al. Acta Mater. 293 (2025) 121070 Table 2
+Task6 J-derived toughness indicator,30.9 MPa sqrt(m),published material measurement,§4.4,Paul et al. Acta Mater. 293 (2025) 121070 Table 3; not used as fracture endpoint
+Task6 assumed near-threshold gamma,2.0 (sensitivity 1.5–2.5),assumed,§4.4,unfitted phenomenological bridge
+Task6 local stress ranges,70 and 80 MPa,assumed,§4.4,not bracket stress-field measurements
+Task6 equivalent crack Y and kappa,1.12 and 1,assumed,§4.4,not measured morphology mapping
+Task6 crack extension endpoint,1 mm at 300000 cycles,assumed,§4.4,not final component fracture criterion
