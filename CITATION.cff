@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use the numerical code or outputs, cite this software repository and the associated article when available."
-title: "From XCT Inspection to Residual Fatigue Risk in Additively Manufactured Aluminium: Computational Supplement"
-type: software
-authors:
-  - family-names: Mani
-    given-names: Sreearravind
-repository-code: "https://github.com/sreearravind/From-XCT-Inspection-to-Residual-Fatigue-Risk-in-AM-Al_A-Failure-Prevention-Framework"
-abstract: "Synthetic and literature-informed Python demonstrations of XCT inspection-conditioned screening acceptance, residual defect populations, fatigue criticality, and crack-extension sensitivity. Not calibrated experimental validation."
